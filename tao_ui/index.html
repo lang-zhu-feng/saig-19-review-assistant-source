@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>小陶掌柜 · 外卖评价助手</title>
+<link rel="icon" href="/bowl.svg"><link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/quick.css"><link rel="stylesheet" href="/phone.css"><link rel="stylesheet" href="/scoring.css"><link rel="stylesheet" href="/focus.css"></head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><img src="/bowl.svg" alt="">小陶掌柜<span id="syncBadge" hidden></span></div>
+<nav><button data-page="inbox" class="active"><i data-i="inbox"></i>评价工作台</button><button data-page="history"><i data-i="history"></i>回复记录</button></nav>
+<div class="flyout shopMenu">
+<button class="shop" id="shopMenu" aria-expanded="false" aria-controls="shopLinks"><i data-i="shop"></i>陶仙居鱼籽炸酱面<i data-i="down"></i></button>
+<div class="menu" id="shopLinks" hidden>
+<button id="settings"><i data-i="shop"></i>门店设置</button>
+<button id="pair" hidden><i data-i="qr"></i>手机扫码</button>
+<button id="help"><i data-i="bulb"></i>使用说明</button>
+</div></div>
+</div></header>
+<main class="wrap">
+<section class="heading">
+<div class="titleRow"><h1 id="title">待回复</h1><button id="urgent" hidden></button></div>
+<div class="actions">
+<button class="bare" id="showCharts" aria-controls="overview" aria-expanded="false"><i data-i="chart"></i><span>图表</span></button>
+<div class="importGroup">
+<button id="mirror" class="primary" hidden><i data-i="mirror"></i>iPhone 投屏</button>
+<button id="mobileShot" class="primary" disabled><i data-i="photo"></i>选截图</button>
+<input type="file" id="mobileFiles" accept="image/png,image/jpeg,image/webp" multiple hidden>
+<div class="flyout">
+<button id="loadMenu" aria-label="读入评价的其他方式" aria-controls="loadLinks" aria-expanded="false"><i data-i="plus"></i><span>读入评价</span><i data-i="down"></i></button>
+<div class="menu" id="loadLinks" hidden>
+<button id="linkPage" hidden><i data-i="refresh"></i>连接商家评价页</button>
+<button id="watch" hidden><i data-i="refresh"></i>自动读评价</button>
+<button id="import"><i data-i="upload"></i>快速导入</button>
+<button id="add"><i data-i="edit"></i>手动录入</button>
+</div></div></div></div></section>
+<section id="liveStatus" hidden><div><b>模拟接收</b><span id="liveProgress" role="status"></span></div><button id="restartLive" class="bare" hidden>重播</button><button id="exitLive" class="bare">退出演示</button></section>
+<div id="arrival" hidden><button id="seeArrival" class="bare" aria-live="assertive"></button><button id="hideArrival" class="bare" aria-label="收起新评价提醒"><i data-i="close"></i></button></div>
+<section id="readingStatus" aria-label="正在读取的平台" hidden>
+<div id="readerInfo"></div><button id="addReader" class="bare">＋ 添加平台</button>
+</section>
+<section id="pageFeeds" hidden aria-label="商家评价页"></section>
+<div id="scoreProgress" class="line" hidden></div>
+<section id="overview" aria-label="待回复分布和近七日评价趋势" hidden></section>
+<div id="work">
+<section class="panel list"><div class="listTop">
+<div class="line"><select id="scope" aria-label="评价来源"><option>门店评价</option></select>
+<button class="bare" id="sort"><i data-i="sort"></i><span>差评优先</span></button>
+<button class="bare" id="find" aria-label="搜索评价" aria-expanded="false" aria-controls="searchBar"><i data-i="search"></i></button></div>
+<div class="filters" id="filters"></div>
+<label class="search" id="searchBar" hidden><i data-i="search"></i><input type="search" id="q" placeholder="搜索评价、顾客或标签" aria-label="搜索评价"></label></div>
+<button class="bare" id="verifyCapture" hidden></button><div id="rows"></div></section>
+<section id="detail" class="panel"></section>
+</div>
+<footer><span><b id="dot"></b><span id="connection">连接中</span></span><span id="sourceInfo"></span></footer>
+</main>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="/icons.js"></script><script src="/charts.js"></script><script src="/screen.js"></script><script src="/mirror.js"></script><script src="/quick.js"></script><script src="/phone.js"></script><script src="/scoring.js"></script><script src="/arrival.js"></script><script src="/app.js"></script><script src="/pageFeeds.js"></script>
+</body></html>

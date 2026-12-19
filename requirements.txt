@@ -1,0 +1,6 @@
+fastapi>=0.110,<1
+uvicorn>=0.27,<1
+openpyxl>=3.1.5,<4
+defusedxml>=0.7.1,<1
+segno>=1.6,<2
+Pillow>=11,<14

@@ -1,0 +1,37 @@
+#help{color:#994322;white-space:nowrap;padding:0 6px;min-height:38px}
+#guide summary{display:flex;justify-content:space-between;font-weight:600}
+#guide p,.aiBox p,.warning{font-size:14px;line-height:1.7;overflow-wrap:anywhere}
+#guide p{color:#625446;padding-bottom:16px}
+#guide{margin-top:12px}
+#guide+div{margin:0}
+.flag{display:inline-block;padding:1px 6px;border-radius:5px;background:#ffe6d5;color:#a63612;font-size:12px;font-weight:600;white-space:nowrap;margin:0 6px}
+.warning{margin:8px 0;background:#fff6ed;padding:10px 12px;border-radius:9px;color:#873515}
+.warning .flag{margin-left:0}
+.aiBox{background:#f2f8f6;border-radius:12px;padding:10px 14px;color:#215f52;margin-top:10px}
+#modal:has(#test){width:min(780px,94%)}
+.scoreLine{font-size:14px;margin-top:8px}
+#scoreNow{color:#bc4115;font-size:14px;min-height:36px}
+.scoreError{color:#b63517;font-size:13px}
+.localNote{display:block;margin-top:6px}
+#scoreProgress{padding:10px 14px;background:#fcf1df;color:#90461a;margin-bottom:12px;border-radius:10px;font-size:14px}
+#scoreProgress button{color:inherit}
+#detail hr{margin:12px 0}
+#detail .editor{margin:10px 0 14px}
+#detail .review{margin:14px 0 10px}
+#detail .reviewFocus{font-size:15px;line-height:1.7;color:#795639}
+@media(max-width:900px){
+ #help,#scoreNow{min-height:44px}
+ #help{font-size:13px}
+ #scope{margin-left:auto}
+ .titleRow{gap:5px}
+ .reading #scoreProgress{display:none}
+ .origin{margin-left:3px;font-size:11px}
+}
+@media(max-width:385px){
+ #help{font-size:12px;padding:0}
+ .titleRow #scope{font-size:13px;padding:5px;max-width:110px}
+ .titleRow h1{font-size:18px}
+ .row .flag{font-size:11px;margin:0 2px}
+}
+
+#reply{white-space:pre-wrap;overflow-wrap:anywhere}

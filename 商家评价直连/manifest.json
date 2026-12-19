@@ -1,0 +1,10 @@
+{
+ "manifest_version":3,
+ "name":"小陶掌柜 · 评价直连",
+ "description":"由店长指定本店的评价正文，新增时同步到本机工作台。",
+ "version":"1.0.0",
+ "permissions":["activeTab","scripting","storage"],
+ "host_permissions":["http://127.0.0.1/*"],
+ "background":{"service_worker":"worker.js"},
+ "action":{"default_title":"连接本店的商家评价页"}
+}
